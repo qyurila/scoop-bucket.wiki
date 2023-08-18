@@ -5,4 +5,4 @@ The apps listed below are those for which I couldn't implement auto-update featu
 
 ## Version List
 
-- ticktick: 4.5.7.0
+- ticktick: 4.5.7.1
